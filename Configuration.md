@@ -1,4 +1,4 @@
-## How to setup your config.cg
+## How to setup your config.cfg
 
 config.cfg has a straight structure with sections on it. On each section there a pair of variables, one to point the main file and the other to set 'variables2check' on the target file. 
 

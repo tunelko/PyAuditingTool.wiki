@@ -1,7 +1,7 @@
 Welcome to the PyAuditingTool wiki!
 
 ## Install 
-1. First, run [install.sh](https://github.com/tunelko/PyAuditingTool/blob/master/install.sh) to meet dependencies. It will make a proper installations dependencies: 
+1. First, run [install.sh](https://github.com/tunelko/PyAuditingTool/blob/master/install.sh) to meet dependencies. It will make a proper dependencies install: 
 
 * apt-get install python-pip python-dev build-essential git-core 
 * pip install argparse

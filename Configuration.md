@@ -11,7 +11,9 @@ File config.cfg has a straight structure with sections on it. On each section th
     [Services]
     # put here sshd variables[space]value you want to check for ssh configuration
     sshd_path =  /etc/ssh/sshd_config
-    sshd_variables2check = PermitRootLogin no:PasswordAuthentication:Protocol 2:X11Forwarding no:MaxAuthTries 3:IgnoreRhosts yes:HostbasedAuthentication no:PermitEmptyPasswords no:PermitUserEnvironment no:ClientAliveInterval 300:ClientAliveCountMax 0
+    sshd_variables2check = PermitRootLogin no:PasswordAuthentication:Protocol 2:X11Forwarding no:\
+    MaxAuthTries 3:IgnoreRhosts yes:HostbasedAuthentication no:PermitEmptyPasswords no:\
+    PermitUserEnvironment no:ClientAliveInterval 300:ClientAliveCountMax 0
 
     # put here mysql variables[space]value you want to check for MySQL configuration 
     mysqld_path = /etc/mysql/my.cnf

@@ -1,4 +1,4 @@
-PyAuditingTool is designed to run whole security and config check or individual ones. By now has four modules that contains a set of task to run:  global_info, users, services, integrity. By default will check all modules, but if you prefer to check only one of them, just pass it as argument, see the help: 
+PyAuditingTool is designed to run whole security and config check or individual ones. By now has four modules that contains a set of task to run:  global_info, users, services, integrity. By default will check all modules, but if you prefer to check only one of them, just pass it as argument(with -ro [module]), see the help: 
 
     usage: PyAuditingTool.py [-h] [-v] [-c] [-f SET_FORMAT [SET_FORMAT ...]]
                              [-ro RUN_ONLY [RUN_ONLY ...]] [-ca] [-ff] [-u]

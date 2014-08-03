@@ -1,6 +1,6 @@
 The main idea of this tool is fast recollect of some (mis)configurations. User's part is not an exception. We launch independently this task with -ro optional argument and 'users'. 
 
-## What it checks?
+## What does it checks?
 
 For now: 
 

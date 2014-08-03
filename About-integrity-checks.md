@@ -1,4 +1,4 @@
-## How works?
+## How it works?
 
 PyAuditingTool checks by default integrity defined via config.cfg (integrity_check_dirs) against md5sums of packages installed on system. Usually on **/var/lib/dpkg/info/*.md5sums** but configurable with **md5sums_packages_path**
 

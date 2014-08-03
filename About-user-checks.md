@@ -8,8 +8,9 @@ For now:
 * Group ID != 0 on users
 * Last 'n' commands per user (configurable)
 * Policy passwords age and information
+* /etc/sudoers config file 
 
-An output example:
+An output example of one user:
 
     Last password change                : Aug 10, 2013
     Password expires                    : never

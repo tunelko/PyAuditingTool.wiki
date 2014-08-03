@@ -19,7 +19,7 @@ PyAuditingTool is designed to run whole security and config check or individual 
       -ff, --flush          Delete any previous data
       -u, --update          Update to the last version of PyAuditingTool
 
-
+Example for services part: 
     
     $ ./PyAuditingTool.py -ro services
     ===================================================================================================

@@ -9,3 +9,13 @@ For now:
 * Last 'n' commands per user (configurable)
 * Policy passwords age and information
 
+An output example:
+
+    Last password change                : Aug 10, 2013
+    Password expires                    : never
+    Password inactive                   : never
+    Account expires                     : never
+    Minimum number of days between password change      : 0
+    Maximum number of days between password change      : 99999
+    Number of days of warning before password expires   : 7
+ 

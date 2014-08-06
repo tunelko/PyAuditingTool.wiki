@@ -53,4 +53,5 @@ Example:
     [OK] Hash OK 7cb8a0c5aeec6afe9f2eec7b13e3b774| File: /bin/zcat
     [OK] Hash OK 066796e32f7e4f032b1199c04a39a9b9| File: /bin/lessecho
     [OK] Hash OK 8fee23b7db38f7fa439ab2a71a5dfef4| File: /bin/cat
+    [WARN] File changed, should be bebbe20665c7e058a81c89484fa9e76f and now is 0b630d4f18c576aba7e06f432db991c2| File: /bin/stty
     ... continues ... 

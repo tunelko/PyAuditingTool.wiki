@@ -17,9 +17,9 @@ You can run this mode with:
 
 Example:
 
-    ===================================================================================================
+    ===========================================================================
     [TASK] 18:17:03 Verifying integrity on /bin
-    ===================================================================================================
+    ===========================================================================
     [OK] Hash OK 10a5a0be2ad3f47fff12daaf1c0256c5| File: /bin/bzexe
     [OK] Hash OK 95cd385b1178330819c6239b43f391bf| File: /bin/busybox
     [OK] Hash OK 90bfebbeef0071424f3983413e047762| File: /bin/zmore
@@ -53,3 +53,4 @@ Example:
     [OK] Hash OK 7cb8a0c5aeec6afe9f2eec7b13e3b774| File: /bin/zcat
     [OK] Hash OK 066796e32f7e4f032b1199c04a39a9b9| File: /bin/lessecho
     [OK] Hash OK 8fee23b7db38f7fa439ab2a71a5dfef4| File: /bin/cat
+    ... continues ... 

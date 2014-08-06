@@ -20,7 +20,6 @@ Example:
     ===================================================================================================
     [TASK] 18:17:03 Verifying integrity on /bin
     ===================================================================================================
-    [CMD] Executing:cat /var/lib/dpkg/info/*.md5sums|grep -E "^[0-9a-f]{32}  bin" > data/tmp_md5_compare_packages.txt
     [OK] Hash OK 10a5a0be2ad3f47fff12daaf1c0256c5| File: /bin/bzexe
     [OK] Hash OK 95cd385b1178330819c6239b43f391bf| File: /bin/busybox
     [OK] Hash OK 90bfebbeef0071424f3983413e047762| File: /bin/zmore
